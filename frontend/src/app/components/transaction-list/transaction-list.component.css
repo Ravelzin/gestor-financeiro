@@ -1,0 +1,174 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.balance-card {
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.balance-card.positive {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.balance-card.negative {
+  background: linear-gradient(135deg, #f44336, #da190b);
+  color: white;
+}
+
+.balance-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  font-weight: normal;
+  opacity: 0.9;
+}
+
+.balance-value {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.filter-section {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.filter-section label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.filter-section input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.transactions-list {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.transactions-list h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.no-transactions {
+  text-align: center;
+  color: #999;
+  padding: 40px 0;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-left: 4px solid #ddd;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.transaction-item.entrada {
+  border-left-color: #4CAF50;
+}
+
+.transaction-item.saida {
+  border-left-color: #f44336;
+}
+
+.transaction-info h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.transaction-meta {
+  margin: 0;
+  font-size: 12px;
+  color: #999;
+}
+
+.transaction-meta .category {
+  background: #e0e0e0;
+  padding: 2px 8px;
+  border-radius: 3px;
+  margin-right: 10px;
+}
+
+.transaction-value {
+  text-align: right;
+}
+
+.transaction-value .value {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.transaction-item.entrada .value {
+  color: #4CAF50;
+}
+
+.transaction-item.saida .value {
+  color: #f44336;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-edit {
+  background: #2196F3;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #0b7dda;
+}
+
+.btn-delete {
+  background: #f44336;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #da190b;
+}
